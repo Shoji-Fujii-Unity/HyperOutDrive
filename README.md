@@ -98,6 +98,7 @@ Touch: landscape; left half steers, right half has GAS / BRK / DRIFT / NOS.
 **Rules** — Fill the NOS gauge with orbs, drifts, jumps and boost pads. Chain actions to raise the combo multiplier (crashing resets it). Damage builds up from wall impacts, off-road driving and rival contact; clearing a checkpoint repairs a little. Zero damage ends the run.
 
 **Data** — progress, top-5 times, medals, ghosts and settings are stored in `localStorage` under the title-specific key `hyperoutdrive_v1`. Data under the former key `hyperneon_overdrive_v1` is left untouched. Use **Settings → Reset data** to erase HyperOutDrive data.
+If browser storage runs out, older ghost recordings are removed first; newer recordings and other progress are kept whenever possible.
 
 **Performance** — lower the graphics quality (Medium/Low disables bloom) if the frame rate drops.
 
@@ -125,5 +126,6 @@ Táctil: apaisado; mitad izquierda dirige, mitad derecha GAS / FRENO / DERRAPE /
 **Reglas** — Carga el NOS con orbes, derrapes, saltos y tapones de impulso. Encadena acciones para subir el multiplicador (chocar lo reinicia). El daño aumenta por impactos, salirse del asfalto y contacto con rivales; cada punto de control repara un poco. Con daño máximo termina la partida.
 
 **Datos** — el progreso, los mejores tiempos, medallas, fantasmas y ajustes se guardan en `localStorage` (clave exclusiva `hyperoutdrive_v1`). Los datos de la clave anterior `hyperneon_overdrive_v1` no se modifican. Usa **Ajustes → Borrar datos** para reiniciar los datos de HyperOutDrive.
+Si se agota el almacenamiento del navegador, se eliminan primero los fantasmas más antiguos; se conservan los más recientes y el progreso siempre que sea posible.
 
 **Rendimiento** — baja la calidad gráfica (Baja desactiva el bloom) si bajan los FPS.
